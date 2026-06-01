@@ -1,0 +1,6 @@
+{
+  "name": "Fitnation Studio",
+  "description": "International level fitness website featuring personalized transformation programs, workouts, nutrition, and advanced fitness tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

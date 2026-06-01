@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&family=Montserrat:wght@800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-blue-dark: #001e38;
+  --color-brand-blue: #00305a;
+  --color-brand-yellow: #facc15;
+  --color-brand-green-dark: #064e3b;
+  --color-brand-green: #10b981;
+}
+
+body {
+  @apply bg-slate-50 text-[#001e38] font-sans antialiased selection:bg-brand-yellow selection:text-[#001e38];
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply text-[#001e38] font-display tracking-tight;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 8px 32px 0 rgba(0, 30, 56, 0.05);
+}
+
+.glass-dark {
+  background: rgba(0, 30, 56, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
